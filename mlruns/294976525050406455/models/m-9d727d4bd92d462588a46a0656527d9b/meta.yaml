@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/chick/Desktop/code/sentiment/mlruns/294976525050406455/models/m-9d727d4bd92d462588a46a0656527d9b/artifacts
+creation_timestamp: 1764782709800
+experiment_id: '294976525050406455'
+last_updated_timestamp: 1764782729817
+model_id: m-9d727d4bd92d462588a46a0656527d9b
+model_type: null
+name: model
+source_run_id: 0a546cdbfa744720972be91eb20c0fc4
+status: 2
+status_message: null
